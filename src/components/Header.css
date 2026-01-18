@@ -1,0 +1,421 @@
+.app-header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 14px 20px;
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+
+/* ===== LEFT ===== */
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Название приложения */
+
+.header-brand {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--text-main);
+    background: rgba(79, 70, 229, 0.12);
+    padding: 6px 10px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 0 1px rgba(79, 70, 229, 0.25);
+}
+
+
+/* Дата */
+
+.header-date {
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.04);
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+
+/* ===== CENTER ===== */
+
+.header-center {
+    padding: 6px 10px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.03);
+    font-size: 13px;
+    color: var(--text-main);
+}
+
+
+/* Центр НЕ исчезает, только скрывается */
+
+.header-center.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+/* ===== RIGHT ===== */
+
+.header-right {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.header-icon {
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    opacity: 0.65;
+    transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+.header-icon:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.header-icon.active {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+
+/* ===== LOGIN / LOGOUT ===== */
+
+.header-auth {
+    background: transparent;
+    border: 1.5px solid var(--border-light);
+    border-radius: 14px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    color: var(--text-main);
+    opacity: 0.8;
+    transition: opacity 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.header-auth:hover {
+    opacity: 1;
+    border-color: var(--text-main);
+    background: rgba(0, 0, 0, 0.04);
+}
+
+
+/* ===== Dropdown ===== */
+
+.settings-dropdown {
+    position: absolute;
+    top: 48px;
+    right: 0;
+    min-width: 260px;
+    background: #f6f7fb;
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    padding: 8px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+    opacity: 0;
+    transform: translateY(-6px);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.settings-dropdown.open {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+
+/* ===== Mini profile ===== */
+
+.profile-mini {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 8px;
+}
+
+.avatar {
+    font-size: 22px;
+}
+
+.profile-info .name {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.profile-info .email {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+
+/* ===== Switch ===== */
+
+.switch-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    font-size: 13px;
+}
+
+.switch {
+    width: 38px;
+    height: 20px;
+    background: #ccc;
+    border-radius: 999px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.25s;
+}
+
+.switch.on {
+    background: #667eea;
+}
+
+.switch .thumb {
+    width: 16px;
+    height: 16px;
+    background: #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.25s;
+}
+
+.switch.on .thumb {
+    transform: translateX(18px);
+}
+
+
+/* ===== Buttons ===== */
+
+.settings-dropdown button {
+    background: transparent;
+    border: none;
+    padding: 10px 12px;
+    text-align: left;
+    border-radius: 10px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--text-main);
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.settings-dropdown button:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+
+/* ===== SOFT LOGOUT ===== */
+
+.settings-dropdown .danger {
+    color: #c26a6a;
+    background: transparent;
+}
+
+.settings-dropdown .danger:hover {
+    background: rgba(194, 106, 106, 0.08);
+    transform: translateY(-1px);
+}
+
+
+/* ===== Divider ===== */
+
+.dropdown-divider {
+    height: 1px;
+    background: var(--border-light);
+    margin: 6px 0;
+}
+
+
+/* ===== Reduce motion ===== */
+
+.reduce-motion * {
+    transition: none !important;
+    animation: none !important;
+}
+
+
+/* ===== Compact mode ===== */
+
+.compact-mode .tracker-card {
+    padding: 14px !important;
+}
+
+.compact-mode .habits-grid {
+    gap: 8px;
+}
+
+.compact-mode .mood-card {
+    padding: 14px !important;
+}
+
+.compact-mode .mood-grid {
+    gap: 8px;
+}
+
+.compact-mode .mood-item {
+    padding: 6px;
+}
+
+.compact-mode .mood-item .emoji {
+    font-size: 22px;
+}
+
+.compact-mode .mood-item span {
+    font-size: 11px;
+}
+
+
+/* ===== Reset button ===== */
+
+.reset-btn {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+
+/* ===== Logout modal ===== */
+
+.logout-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.logout-modal {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 22px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.25s ease;
+}
+
+.logout-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.logout-text {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+}
+
+.logout-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.logout-actions button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 13px;
+    cursor: pointer;
+    border: none;
+}
+
+.logout-actions .cancel {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.logout-actions .confirm {
+    background: rgba(229, 115, 115, 0.15);
+    color: #b84b4b;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/*------Переключатель акканта-------*/
+
+.account-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.account-remove {
+    background: transparent;
+    border: none;
+    color: #9ca3af;
+    /* мягкий серый */
+    font-size: 12px;
+    /* маленький */
+    line-height: 1;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 50%;
+    transition: all 0.15s ease;
+}
+
+.account-remove:hover {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.08);
+    transform: scale(1.1);
+}
+
+.account-remove:active {
+    transform: scale(0.95);
+}
+
+.accounts-title {
+    font-weight: 500;
+    opacity: 0.8;
+    margin-bottom: 6px;
+}
+
+.pin-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.soft-danger {
+    color: #ef4444;
+    background: transparent;
+    border: none;
+    opacity: 0.7;
+}
+
+.soft-danger:hover {
+    opacity: 1;
+}

@@ -1,0 +1,86 @@
+.summary-card {
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 12px 12px 24px rgba(0, 0, 0, 0.18), -12px -12px 24px rgba(255, 255, 255, 0.9);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+
+/* ===== Base text ===== */
+
+.summary-title {
+    font-size: 20px;
+    margin: 0;
+}
+
+.summary-text {
+    font-size: 14px;
+}
+
+.summary-reflection {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+}
+
+.summary-reflection p {
+    margin: 0;
+}
+
+.summary-facts {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+
+/* ===== FINAL MOOD TEXT COLORS ===== */
+
+
+/* LIGHT */
+
+.site:not(.dark) .summary-card.with-mood-bg .mood-text-primary {
+    color: #0f172a;
+}
+
+.site:not(.dark) .summary-card.with-mood-bg .mood-text-secondary {
+    color: #1f2937;
+}
+
+.site:not(.dark) .summary-card.with-mood-bg .mood-text-muted {
+    color: #334155;
+}
+
+
+/* DARK */
+
+.site.dark .summary-card.with-mood-bg .mood-text-primary {
+    color: #ffffff;
+}
+
+.site.dark .summary-card.with-mood-bg .mood-text-secondary {
+    color: #f1f5f9;
+}
+
+.site.dark .summary-card.with-mood-bg .mood-text-muted {
+    color: #e5e7eb;
+}
+
+
+/* numbers */
+
+.site .summary-card.with-mood-bg strong {
+    color: currentColor;
+}
+
+
+/* extra contrast */
+
+.site.dark .summary-card.with-mood-bg {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}

@@ -1,0 +1,139 @@
+/* ================= HABITS ================= */
+
+.habits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 50px;
+}
+
+.habit-card {
+    position: relative;
+    padding: 12px 10px;
+    padding-bottom: 28px;
+    border-radius: 16px;
+    background: #f0f0f3;
+    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.12), -6px -6px 12px rgba(255, 255, 255, 0.9);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    min-height: 92px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.habit-card:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-hover);
+}
+
+.habit-card.done {
+    background: linear-gradient(180deg, #e8edff, #f3f5ff);
+    box-shadow: 0 0 0 2px #667eea, 6px 6px 12px rgba(0, 0, 0, 0.12), -6px -6px 12px rgba(255, 255, 255, 0.9);
+}
+
+.habit-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.habit-icon {
+    font-size: 20px;
+}
+
+.habit-label {
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.2;
+    padding: 0 4px;
+    margin-bottom: 6px;
+    word-break: break-word;
+}
+
+.habit-check {
+    position: absolute;
+    bottom: 6px;
+    right: 8px;
+    font-size: 13px;
+    color: #667eea;
+    font-weight: 700;
+    opacity: 0.9;
+}
+
+.habit-remove {
+    background: none;
+    border: none;
+    font-size: 12px;
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.habit-remove:hover {
+    opacity: 1;
+}
+
+
+/* ===== Habits status ===== */
+
+.habits-status {
+    font-size: 12px;
+    margin-top: 6px;
+    opacity: 0.85;
+}
+
+.habits-status.done {
+    color: #2e7d32;
+}
+
+.habits-status.almost {
+    color: #f4b400;
+}
+
+.habits-status.missing {
+    color: #e53935;
+}
+
+.habits-status.empty {
+    color: #757575;
+}
+
+
+/* delete */
+
+.habit-delete {
+    background: none;
+    border: none;
+    color: #e53935;
+    font-size: 14px;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.habit-row:hover .habit-delete {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+
+/* ===== INPUT НОВОЙ ПРИВЫЧКИ ===== */
+
+.habit-input {
+    margin-bottom: 20px;
+    /* ⬅️ больше пространства перед карточками */
+}
+
+
+/* само поле ввода */
+
+.habit-input input {
+    width: 100%;
+    padding: 14px 16px;
+    /* ⬅️ делает поле выше */
+    font-size: 14px;
+    border-radius: 14px;
+    border: 1px solid rgba(120, 90, 70, 0.15);
+    background: var(--bg-white);
+    color: var(--text-main);
+}

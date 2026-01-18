@@ -1,0 +1,6 @@
+.site input,
+.site textarea {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    color: #111827;
+}

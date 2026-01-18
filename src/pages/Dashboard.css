@@ -1,0 +1,119 @@
+.dashboard {
+    display: flex;
+    justify-content: center;
+    padding: 24px 16px;
+}
+
+.dashboard-inner {
+    width: 100%;
+    max-width: 1040px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+/* ===== GRID: СТОЛБИКИ + НАСТРОЕНИЕ + СОН + О ДНЕ ===== */
+
+.trackers-grid {
+    display: grid;
+    grid-template-columns: 36px 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 16px;
+    /* ✅ ВАЖНО: расстояние до блока Привычки */
+    margin-bottom: 50px;
+}
+
+
+/* ===== КАЛЕНДАРНЫЕ СТОЛБИКИ ===== */
+
+.calendar-bars {
+    grid-row: 1 / span 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 6px 0;
+}
+
+.calendar-bar {
+    flex: 1;
+    margin: 3px 0;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.calendar-bar.active {
+    background: rgba(102, 126, 234, 0.85);
+}
+
+
+/* ===== НАСТРОЕНИЕ ===== */
+
+.trackers-grid> :nth-child(2) {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+
+/* ===== СОН ===== */
+
+.trackers-grid> :nth-child(3) {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+
+/* ===== О ДНЕ — ПО ЦЕНТРУ ПОД НАСТРОЕНИЕМ И СНОМ ===== */
+
+.trackers-grid> :nth-child(4) {
+    grid-column: 2 / span 2;
+    grid-row: 2;
+}
+
+
+/* ===== ОБЩИЕ СЕКЦИИ ===== */
+
+.dashboard-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+/*---------Сохраняем данные------------*/
+
+.save-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.save-button {
+    padding: 14px 30px;
+    border-radius: 18px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #f3e8d8, #e9dcc9);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s ease;
+}
+
+.save-button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.save-button:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.unsaved-hint {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #9a7b5f;
+}

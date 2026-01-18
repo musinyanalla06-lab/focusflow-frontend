@@ -1,0 +1,55 @@
+.tracker-card,
+.summary-card,
+.mood-card,
+.habit-card {
+    background: var(--card-neutral);
+    /* 🔙 как раньше */
+    padding: 22px;
+    /* было 20 */
+    border-radius: 18px;
+    /* оставляем */
+    border: 1px solid var(--border-light);
+    /* 🔙 старая мягкая тень */
+    box-shadow: 0 8px 20px rgba(120, 90, 70, 0.12);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    min-height: 220px;
+}
+
+.tracker-card:hover,
+.summary-card:hover,
+.mood-card:hover,
+.habit-card:hover {
+    transform: translateY(-3px);
+}
+
+.tracker-card {
+    background: linear-gradient( 180deg, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0)), var(--card-neutral);
+}
+
+
+/* ================= MOOD CARDS ================= */
+
+.mood-great .tracker-card,
+.mood-great .summary-card {
+    background: var(--card-great);
+}
+
+.mood-good .tracker-card,
+.mood-good .summary-card {
+    background: var(--card-good);
+}
+
+.mood-okay .tracker-card,
+.mood-okay .summary-card {
+    background: var(--card-okay);
+}
+
+.mood-bad .tracker-card,
+.mood-bad .summary-card {
+    background: var(--card-bad);
+}
+
+.mood-awful .tracker-card,
+.mood-awful .summary-card {
+    background: var(--card-awful);
+}

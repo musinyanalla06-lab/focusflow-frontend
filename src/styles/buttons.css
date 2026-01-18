@@ -1,0 +1,17 @@
+button {
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 0.6em 1.2em;
+    font-size: 1em;
+    font-weight: 500;
+    font-family: inherit;
+    background: #ffffff;
+    cursor: pointer;
+    transition: background 0.25s, border-color 0.25s, transform 0.15s;
+}
+
+button:hover {
+    background: #f3f4f6;
+    border-color: rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}

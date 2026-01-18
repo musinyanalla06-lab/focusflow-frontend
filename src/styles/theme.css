@@ -1,0 +1,38 @@
+:root {
+    /* ===== MOOD COLORS — PAPER & VISIBLE ===== */
+    /* 😄 GREAT — тёплый персиковый */
+    --great-light: #EED4C4;
+    --great-bg: #F7EAE1;
+    /* 🙂 GOOD — тёплый бежево-оливковый */
+    --good-light: #DED6C8;
+    --good-bg: #F2EEE8;
+    /* 😐 OKAY — чистая бумага */
+    --okay-light: #EAE3DC;
+    --okay-bg: #F7F4F0;
+    /* 😔 BAD — песочно-розовый */
+    --bad-light: #E6C6B3;
+    --bad-bg: #F4E6DC;
+    /* 😢 AWFUL — пыльная роза */
+    --awful-light: #D9B4B4;
+    --awful-bg: #F0DEDE;
+    /* ===== BASE ===== */
+    --bg-white: #F5EEE8;
+    --bg-card: #EAE5DF;
+    --text-main: #4A4743;
+    --text-muted: #7E7872;
+    --border-light: rgba(120, 90, 70, 0.14);
+    --shadow-soft: 0 10px 26px rgba(120, 90, 70, 0.14);
+    --shadow-hover: 0 14px 34px rgba(120, 90, 70, 0.18);
+    /* ===== CARD BACKGROUNDS (PASTEL) ===== */
+    --card-neutral: #F9F5F2;
+    --card-great: #F7EAE3;
+    /* персиково-розовый */
+    --card-good: #EEF2EA;
+    /* пастельный зелёный */
+    --card-okay: #F6F1EC;
+    /* тёплая бумага */
+    --card-bad: #F5E9E1;
+    /* песочно-розовый */
+    --card-awful: #F2E6E6;
+    /* пыльная роза */
+}

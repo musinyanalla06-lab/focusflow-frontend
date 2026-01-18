@@ -1,0 +1,25 @@
+.energy-breakdown {
+    margin-top: 16px;
+}
+
+.energy-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.energy-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.energy-total {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 15px;
+}

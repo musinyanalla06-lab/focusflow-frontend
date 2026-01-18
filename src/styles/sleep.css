@@ -1,0 +1,191 @@
+/* ================= SLEEP TRACKER ================= */
+
+.sleep-tracker.low {
+    border-left: 6px solid #e53935;
+}
+
+.sleep-tracker.mid {
+    border-left: 6px solid #f4b400;
+}
+
+.sleep-tracker.high {
+    border-left: 6px solid #2e7d32;
+}
+
+.sleep-status {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* ===== Левая линия сна (как раньше) ===== */
+
+.sleep-tracker.low {
+    border-left: 4px solid #e53935;
+}
+
+.sleep-tracker.mid {
+    border-left: 4px solid #f4b400;
+}
+
+.sleep-tracker.high {
+    border-left: 4px solid #2e7d32;
+}
+
+
+/* ================= WEEKLY CHART GRID (FIXED) ================= */
+
+.sleep-chart {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    column-gap: 12px;
+    height: 176px;
+}
+
+
+/* ===== COLUMN STRUCTURE ===== */
+
+.sleep-bar-wrapper {
+    width: 100%;
+    display: grid;
+    grid-template-rows: 16px 140px auto;
+    justify-items: center;
+}
+
+
+/* ===== VALUE ===== */
+
+.sleep-value {
+    height: 16px;
+    line-height: 16px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #555;
+    text-align: center;
+}
+
+
+/* ===== BAR AREA ===== */
+
+.sleep-bar-area {
+    height: 140px;
+    width: 32px;
+    display: flex;
+    align-items: flex-end;
+}
+
+
+/* ===== BAR BACKGROUND ===== */
+
+.sleep-bar-bg {
+    width: 100%;
+    height: 100%;
+    background: #e0e0e0;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+
+/* ===== BAR ===== */
+
+.sleep-bar {
+    width: 100%;
+    border-radius: 6px;
+    transition: height 0.4s ease;
+    transform-origin: bottom;
+}
+
+
+/* ===== LABEL ===== */
+
+.sleep-label {
+    min-height: 28px;
+    margin-top: 6px;
+    font-size: 11px;
+    color: #666;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.sleep-label .weekday {
+    font-weight: 600;
+}
+
+.sleep-label .date {
+    font-size: 10px;
+    text-transform: capitalize;
+}
+
+
+/* ===== NORM LINE ===== */
+
+.sleep-norm-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 1px;
+    border-top: 1px dashed rgba(0, 0, 0, 0.35);
+    pointer-events: none;
+}
+
+
+/* ===== BEST DAY ===== */
+
+.best .sleep-bar {
+    box-shadow: 0 0 12px rgba(255, 200, 0, 0.8);
+}
+
+
+/* ===== Mood gradient & animation ===== */
+
+.sleep-bar {
+    width: 100%;
+    border-radius: 6px;
+    transform-origin: bottom;
+}
+
+.sleep-bar.animated {
+    animation: growBar 0.5s ease forwards;
+    transform: scaleY(0);
+}
+
+@keyframes growBar {
+    to {
+        transform: scaleY(1);
+    }
+}
+
+
+/* ===== Highlights ===== */
+
+.sleep-bar-wrapper.today .sleep-label {
+    font-weight: 700;
+}
+
+.sleep-bar-wrapper.weekend .sleep-label {
+    color: #999;
+}
+
+.sleep-bar-wrapper.best .sleep-bar-bg {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
+
+
+/* highlight TODAY — only label */
+
+.sleep-bar-wrapper.today .sleep-label {
+    color: #000;
+    font-weight: 700;
+}
+
+.sleep-bar-wrapper.today .sleep-label .date {
+    color: #667eea;
+}

@@ -1,0 +1,72 @@
+.weekly-reflection {
+    margin-top: 16px;
+}
+
+.reflection-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.reflection-week-tone {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.reflection-question {
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.reflection-hint {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 6px;
+}
+
+.reflection-input {
+    width: 100%;
+    min-height: 80px;
+    resize: vertical;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.reflection-input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.reflection-save {
+    margin-top: 8px;
+    align-self: flex-start;
+}
+
+.reflection-done {
+    margin-top: 6px;
+    font-size: 12px;
+    color: #4caf50;
+}
+
+.reflection-auto {
+    margin-top: 6px;
+    font-size: 14px;
+    opacity: 0.8;
+    line-height: 1.4;
+}
+
+.weekly-mood-summary {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(0, 0, 0, 0.1);
+    display: flex;
+    gap: 8px;
+    font-size: 14px;
+    opacity: 0.85;
+}

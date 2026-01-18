@@ -1,0 +1,28 @@
+.site {
+    min-height: 100vh;
+    background: var(--bg-white);
+    transition: background 0.6s ease;
+}
+
+
+/* более выраженный верх + мягкий низ */
+
+.site.mood-great {
+    background: linear-gradient( 180deg, var(--great-light) 0%, var(--great-bg) 45%, var(--bg-white) 100%);
+}
+
+.site.mood-good {
+    background: linear-gradient( 180deg, var(--good-light) 0%, var(--good-bg) 45%, var(--bg-white) 100%);
+}
+
+.site.mood-okay {
+    background: linear-gradient( 180deg, var(--okay-light) 0%, var(--okay-bg) 45%, var(--bg-white) 100%);
+}
+
+.site.mood-bad {
+    background: linear-gradient( 180deg, var(--bad-light) 0%, var(--bad-bg) 45%, var(--bg-white) 100%);
+}
+
+.site.mood-awful {
+    background: linear-gradient( 180deg, var(--awful-light) 0%, var(--awful-bg) 45%, var(--bg-white) 100%);
+}

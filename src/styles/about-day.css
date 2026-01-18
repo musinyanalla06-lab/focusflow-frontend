@@ -1,0 +1,46 @@
+/* ===== ABOUT THE DAY ===== */
+
+.about-day {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /* ⬅️ равняется другим карточкам */
+}
+
+
+/* поле ввода */
+
+.about-day textarea {
+    width: 90%;
+    /* ⬅️ занимает всю ширину блока */
+    min-height: 110px;
+    /* ⬅️ стало длиннее */
+    resize: vertical;
+    padding: 16px 18px;
+    /* больше воздуха */
+    border-radius: 16px;
+    font-size: 15px;
+    line-height: 1.5;
+    font-family: inherit;
+    background: var(--bg-white);
+    border: 1px solid rgba(120, 90, 70, 0.15);
+    color: var(--text-main);
+}
+
+
+/* текст-подсказка */
+
+.about-day-prompt {
+    margin-bottom: 12px;
+    /* ⬅️ было меньше — стало комфортнее */
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+
+/* фокус — мягкий, без скачков */
+
+.about-day textarea:focus {
+    outline: none;
+    border-color: rgba(102, 126, 234, 0.6);
+}
